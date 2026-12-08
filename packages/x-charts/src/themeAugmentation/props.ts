@@ -1,3 +1,4 @@
+
 import type { BarLabelProps } from '../BarChart/BarLabel';
 import type { BarChartProps } from '../BarChart/BarChart';
 import type { ChartsGridProps } from '../ChartsGrid';
@@ -13,28 +14,32 @@ import type { ChartsDataProviderProps } from '../ChartsDataProvider';
 import type { ChartsLayerContainerProps } from '../ChartsLayerContainer';
 import type { ChartsSvgLayerProps } from '../ChartsSvgLayer';
 import type { ChartsRadialGridProps } from '../ChartsRadialGrid';
+import type { ChartsRadialDataProviderProps } from '../ChartsRadialDataProvider';
 
 export interface ChartsComponentsPropsList {
   MuiChartsXAxis: ChartsXAxisProps;
   MuiChartsYAxis: ChartsYAxisProps;
   MuiChartsGrid: ChartsGridProps;
-  MuiRadialChartsGrid: ChartsRadialGridProps;
+  MuiChartsRadialGrid: ChartsRadialGridProps;
   MuiChartsLegend: ChartsLegendProps;
   MuiChartsLocalizationProvider: ChartsLocalizationProviderProps;
   MuiChartsTooltip: ChartsTooltipProps;
   MuiChartsSurface: ChartsSurfaceProps;
   MuiChartsLayerContainer: ChartsLayerContainerProps;
   MuiChartsSvgLayer: ChartsSvgLayerProps;
-
   MuiChartsDataProvider: ChartsDataProviderProps;
+  MuiChartsRadialDataProvider: ChartsRadialDataProviderProps;
 
   // BarChart components
   MuiBarChart: BarChartProps;
   MuiBarLabel: BarLabelProps;
+
   // LineChart components
   MuiLineChart: LineChartProps;
+
   // ScatterChart components
   MuiScatterChart: ScatterChartProps;
+
   // PieChart components
   MuiPieChart: PieChartProps;
 }
